@@ -1,0 +1,9 @@
+{
+  "name": "CareerLens AI",
+  "actionType": "match",
+  "statuses": [
+    "Saved",
+    "Matched"
+  ],
+  "statusDone": "Matched"
+}

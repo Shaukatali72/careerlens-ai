@@ -1,0 +1,34 @@
+[
+  {
+    "id": "JOB-01",
+    "title": "Mobile Engineer",
+    "subtitle": "Remote \u00b7 Flutter team",
+    "status": "Saved",
+    "value": 0,
+    "detail": "flutter, dart, rest, testing, git"
+  },
+  {
+    "id": "JOB-02",
+    "title": "Full Stack Developer",
+    "subtitle": "Remote \u00b7 Product engineering",
+    "status": "Saved",
+    "value": 0,
+    "detail": "flutter, python, fastapi, sql, docker"
+  },
+  {
+    "id": "JOB-03",
+    "title": "AI Application Engineer",
+    "subtitle": "Remote \u00b7 AI products",
+    "status": "Saved",
+    "value": 0,
+    "detail": "python, api, prompt engineering, evaluation, sql"
+  },
+  {
+    "id": "JOB-04",
+    "title": "Senior Flutter Developer",
+    "subtitle": "Remote \u00b7 Platform team",
+    "status": "Saved",
+    "value": 0,
+    "detail": "flutter, dart, bloc, architecture, ci"
+  }
+]
